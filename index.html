@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كلية مكاطيع نعايل - Makatie' Naa'il College</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="logo-text">كلية <span>مكاطيع نعايل</span></div>
+            </div>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#departments">الأقسام</a></li>
+                    <li><a href="#faculty">الهيئة التدريسية</a></li>
+                    <li><a href="#schedule">الجدول الدراسي</a></li>
+                    <li><a href="#dashboard">لوحة الطالب</a></li>
+                    <li><a href="#library">المكتبة</a></li>
+                    <li><a href="#programs">البرامج المدفوعة</a></li>
+                    <li><a href="#testimonials">التعليقات</a></li>
+                    <li><a href="#contact">اتصل بنا</a></li>
+                </ul>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>كلية <span>مكاطيع نعايل</span><br>للتميز الأكاديمي</h1>
+                <p>"شهاداتنا لا تضمن لك وظيفة!" - نواكشوط، موريتانيا</p>
+                <div class="hero-buttons">
+                    <a href="#dashboard" class="btn btn-primary">سجل الآن مجاناً</a>
+                    <a href="#programs" class="btn btn-secondary">البرامج المميزة</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-placeholder">
+                    <i class="fas fa-university"></i>
+                    <p>أول كلية من نوعها في موريتانيا</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Access Section -->
+    <section class="quick-access">
+        <div class="container">
+            <div class="section-title">
+                <h2>الوصول السريع</h2>
+                <p>استكشف أقسام الكلية وخدماتنا المميزة</p>
+            </div>
+            
+            <div class="access-cards">
+                <div class="glass-card access-card">
+                    <div class="access-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>البرامج الأكاديمية</h3>
+                    <p>اكتشف برامجنا الدراسية الفريدة من نوعها</p>
+                </div>
+                
+                <div class="glass-card access-card">
+                    <div class="access-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>الهيئة التدريسية</h3>
+                    <p>تعرف على دكاترتنا المتخصصين بأعلى الخبرات</p>
+                </div>
+                
+                <div class="glass-card access-card">
+                    <div class="access-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>الجدول الدراسي</h3>
+                    <p>خطط لدراستك الأكاديمية الأسبوعية</p>
+                </div>
+                
+                <div class="glass-card access-card">
+                    <div class="access-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>لوحة الطالب</h3>
+                    <p>تابع درجاتك وتقييماتك الأكاديمية</p>
+                </div>
+                
+                <div class="glass-card access-card">
+                    <div class="access-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>المكتبة الرقمية</h3>
+                    <p>استكشف مراجعنا الأكاديمية الفريدة</p>
+                </div>
+                
+                <div class="glass-card access-card">
+                    <div class="access-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>الشهادات المعتمدة</h3>
+                    <p>احصل على شهاداتنا المميزة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section id="departments" class="departments">
+        <div class="container">
+            <div class="section-title">
+                <h2>البرامج الأكاديمية</h2>
+                <p>اكتشف برامجنا الدراسية الفريدة من نوعها في العالم</p>
+            </div>
+            
+            <div class="courses-grid">
+                <div class="glass-card course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                    <h3>تعدال أتاي</h3>
+                    <p>دراسة متقدمة في طقوس تحضير الشاي الموريتاني الأصيل وتقنيات تقديمه باحترافية.</p>
+                    <div class="course-info">
+                        <span><i class="fas fa-user"></i> د. مبارك</span>
+                        <span><i class="fas fa-clock"></i> 4 ساعات أسبوعياً</span>
+                    </div>
+                    <button class="btn btn-secondary download-lesson-btn" data-course="تعدال أتاي" style="width: 100%; margin-top: 15px;">تحميل المنهج الدراسي</button>
+                </div>
+                
+                <div class="glass-card course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>لعب بلت وتورنيكه</h3>
+                    <p>دراسة متقدمة في تحليل استراتيجيات لعبة البلوت وفنون قراءة لغة الجسد أثناء اللعب.</p>
+                    <div class="course-info">
+                        <span><i class="fas fa-user"></i> د. محمد لمين محمد يحي</span>
+                        <span><i class="fas fa-clock"></i> 6 ساعات أسبوعياً</span>
+                    </div>
+                    <button class="btn btn-secondary download-lesson-btn" data-course="لعب بلت وتورنيكه" style="width: 100%; margin-top: 15px;">تحميل المنهج الدراسي</button>
+                </div>
+                
+                <div class="glass-card course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>هندسة لخريط</h3>
+                    <p>دراسة متقدمة في إدارة المطبخ المنزلي وتخطيط الوجبات وتقنيات الطهي الاحترافية.</p>
+                    <div class="course-info">
+                        <span><i class="fas fa-user"></i> د. مصطاف</span>
+                        <span><i class="fas fa-clock"></i> 5 ساعات أسبوعياً</span>
+                    </div>
+                    <button class="btn btn-secondary download-lesson-btn" data-course="هندسة لخريط" style="width: 100%; margin-top: 15px;">تحميل المنهج الدراسي</button>
+                </div>
+                
+                <div class="glass-card course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>فن لحليق</h3>
+                    <p>دراسة متقدمة في تقنيات تأجيل المهام وإبداع الأعذار المبتكرة لتفادي المسؤوليات.</p>
+                    <div class="course-info">
+                        <span><i class="fas fa-user"></i> د. مختار</span>
+                        <span><i class="fas fa-clock"></i> 10 ساعات أسبوعياً</span>
+                    </div>
+                    <button class="btn btn-secondary download-lesson-btn" data-course="فن لحليق" style="width: 100%; margin-top: 15px;">تحميل المنهج الدراسي</button>
+                </div>
+                
+                <div class="glass-card course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <h3>تحليل الأنمي</h3>
+                    <p>دراسة متقدمة في تحليل الرسوم اليابانية المتحركة وتأثيرها على الثقافة العالمية.</p>
+                    <div class="course-info">
+                        <span><i class="fas fa-user"></i> د. عثمان الخسيس</span>
+                        <span><i class="fas fa-clock"></i> 8 ساعات أسبوعياً</span>
+                    </div>
+                    <button class="btn btn-secondary download-lesson-btn" data-course="تحليل الأنمي" style="width: 100%; margin-top: 15px;">تحميل المنهج الدراسي</button>
+                </div>
+                
+                <div class="glass-card course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3>دراسات المسلسلات الأمريكية</h3>
+                    <p>دراسة متقدمة في تحليل المسلسلات الأمريكية وتطور الدراما التلفزيونية العالمية.</p>
+                    <div class="course-info">
+                        <span><i class="fas fa-user"></i> د. إسماعيل صغير</span>
+                        <span><i class="fas fa-clock"></i> 10 ساعات أسبوعياً</span>
+                    </div>
+                    <button class="btn btn-secondary download-lesson-btn" data-course="دراسات المسلسلات الأمريكية" style="width: 100%; margin-top: 15px;">تحميل المنهج الدراسي</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty Section -->
+    <section id="faculty" class="faculty">
+        <div class="container">
+            <div class="section-title">
+                <h2>الهيئة التدريسية</h2>
+                <p>تعرف على دكاترتنا المتخصصين ذوي الخبرة الواسعة</p>
+            </div>
+            
+            <div class="faculty-grid">
+                <div class="glass-card professor-card">
+                    <div class="professor-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>د. مبارك</h3>
+                    <div class="professor-specialty">تعدال أتاي</div>
+                    <p>خبير في طقوس تحضير الشاي التقليدي باربع سنوات من الخبرة الأكاديمية. حاصل على دكتوراه في "ثقافة الشاي الاجتماعي".</p>
+                    <div class="professor-contact">
+                        <i class="fas fa-envelope"></i> mbarak@makatie-naail.mr
+                    </div>
+                </div>
+                
+                <div class="glass-card professor-card">
+                    <div class="professor-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>د. محمد لمين محمد يحي</h3>
+                    <div class="professor-specialty">لعب بلت وتورنيكه</div>
+                    <p>محلل استراتيجي لألعاب الورق وخاصة البلوت بسنتين من الخبرة الأكاديمية. مؤلف كتاب "البلوت بين الحظ والاستراتيجية".</p>
+                    <div class="professor-contact">
+                        <i class="fas fa-envelope"></i> mlamin.mohamed@makatie-naail.mr
+                    </div>
+                </div>
+                
+                <div class="glass-card professor-card">
+                    <div class="professor-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>د. مصطاف</h3>
+                    <div class="professor-specialty">هندسة لخريط</div>
+                    <p>خبير في الفنون الطهوية وإدارة المطابخ المنزلية بسنة واحدة من الخبرة الأكاديمية. حاصل على براءة اختراع "طنجرة الطهي الذكية".</p>
+                    <div class="professor-contact">
+                        <i class="fas fa-envelope"></i> moustapha@makatie-naail.mr
+                    </div>
+                </div>
+                
+                <div class="glass-card professor-card">
+                    <div class="professor-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>د. مختار</h3>
+                    <div class="professor-specialty">فن لحليق</div>
+                    <p>خبير في تقنيات تأجيل المهام وإبداع الأعذار بثلاث سنوات من الخبرة الأكاديمية. مؤلف كتاب "غداً سأبدأ.. ربما!".</p>
+                    <div class="professor-contact">
+                        <i class="fas fa-envelope"></i> mokhtar@makatie-naail.mr
+                    </div>
+                </div>
+                
+                <div class="glass-card professor-card">
+                    <div class="professor-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>د. عثمان الخسيس</h3>
+                    <div class="professor-specialty">تحليل الأنمي</div>
+                    <p>زنديق خبير في الرسوم اليابانية المتحركة منذ الولادة. حاصل على جائزة "أفضل محلل أنمي عربي".</p>
+                    <div class="professor-contact">
+                        <i class="fas fa-envelope"></i> othman.alkhasis@makatie-naail.mr
+                    </div>
+                </div>
+                
+                <div class="glass-card professor-card">
+                    <div class="professor-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>د. إسماعيل صغير</h3>
+                    <div class="professor-specialty">دراسات المسلسلات الأمريكية</div>
+                    <p>خبير في المسلسلات الأمريكية والدراما التلفزيونية بخمس سنوات من الخبرة الأكاديمية. مقدم برنامج "نقد درامي ساخر".</p>
+                    <div class="professor-contact">
+                        <i class="fas fa-envelope"></i> ismail.saghir@makatie-naail.mr
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <div class="section-title">
+                <h2>الجدول الدراسي</h2>
+                <p>خطط لدراستك الأكاديمية الأسبوعية</p>
+            </div>
+            
+            <div class="schedule-container">
+                <table class="schedule-table" id="scheduleTable">
+                    <thead>
+                        <tr>
+                            <th>الوقت</th>
+                            <th>الإثنين</th>
+                            <th>الثلاثاء</th>
+                            <th>الأربعاء</th>
+                            <th>الخميس</th>
+                            <th>الجمعة</th>
+                            <th>السبت</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>08:00 - 10:00</td>
+                            <td>تعدال أتاي</td>
+                            <td>لعب بلت وتورنيكه</td>
+                            <td>هندسة لخريط</td>
+                            <td>فن لحليق</td>
+                            <td>تحليل الأنمي</td>
+                            <td>دراسات المسلسلات الأمريكية</td>
+                        </tr>
+                        <tr>
+                            <td>10:00 - 12:00</td>
+                            <td>تعدال أتاي</td>
+                            <td>لعب بلت وتورنيكه</td>
+                            <td>هندسة لخريط</td>
+                            <td>فن لحليق</td>
+                            <td>تحليل الأنمي</td>
+                            <td>دراسات المسلسلات الأمريكية</td>
+                        </tr>
+                        <tr>
+                            <td>14:00 - 16:00</td>
+                            <td>ورشة عملية</td>
+                            <td>تدريبات ميدانية</td>
+                            <td>حلقات نقاش</td>
+                            <td>عروض تقديمية</td>
+                            <td>مشاريع جماعية</td>
+                            <td>امتحانات أسبوعية</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="schedule-actions" style="text-align: center; margin-top: 30px;">
+                <button class="btn btn-primary" id="downloadScheduleBtn">تحميل الجدول كـ PDF</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Dashboard Section -->
+    <section id="dashboard" class="dashboard">
+        <div class="container">
+            <div class="section-title">
+                <h2>لوحة الطالب</h2>
+                <p>سجل معلوماتك وتابع درجاتك الأكاديمية</p>
+            </div>
+            
+            <div class="glass-card registration-form" id="registrationForm">
+                <h3 style="text-align: center; margin-bottom: 20px;">تسجيل طالب جديد</h3>
+                <div class="form-group">
+                    <label for="studentName">الاسم الكامل</label>
+                    <input type="text" id="studentName" placeholder="أدخل اسمك الكامل">
+                </div>
+                <div class="form-group">
+                    <label for="studentDepartment">القسم</label>
+                    <select id="studentDepartment">
+                        <option value="makatie-naail">مكاطيع نعايل</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="studentId">رقم الطالب (6 أرقام)</label>
+                    <input type="text" id="studentId" placeholder="أدخل رقم طالب مكون من 6 أرقام" maxlength="6">
+                </div>
+                <button class="btn btn-primary" id="registerBtn" style="width: 100%;">تسجيل الطالب</button>
+            </div>
+            
+            <div class="glass-card dashboard-content" id="dashboardContent">
+                <div class="student-info">
+                    <div>
+                        <h3 id="displayName"></h3>
+                        <p id="displayDepartment"></p>
+                        <p id="displayId"></p>
+                        <p id="displayAverage" style="font-weight: bold; font-size: 1.2rem; margin-top: 10px;"></p>
+                    </div>
+                    <div>
+                        <button class="btn btn-primary" id="downloadIdBtn">تحميل بطاقة الطالب</button>
+                    </div>
+                </div>
+                
+                <table class="grades-table">
+                    <thead>
+                        <tr>
+                            <th>المادة</th>
+                            <th>الدرجة</th>
+                            <th>الأستاذ</th>
+                        </tr>
+                    </thead>
+                    <tbody id="gradesTableBody">
+                        <!-- Grades will be populated by JavaScript -->
+                    </tbody>
+                </table>
+                
+                <div class="certificate-actions">
+                    <button class="btn btn-primary" id="downloadCertificateBtn">تحميل شهادة التخرج</button>
+                    <button class="btn btn-secondary" id="newRegistrationBtn">تسجيل طالب جديد</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Library Section -->
+    <section id="library" class="library">
+        <div class="container">
+            <div class="section-title">
+                <h2>المكتبة الرقمية</h2>
+                <p>استكشف مراجعنا الأكاديمية الفريدة</p>
+            </div>
+            
+            <div class="books-grid">
+                <div class="glass-card book-card">
+                    <div class="book-cover">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>الدرر الثمينة في زواج السمينة</h3>
+                    <div class="book-author">د. عثمان الخسيس</div>
+                    <p>دليل شامل لعادات وتقاليد الزواج في المجتمع الموريتاني، مع تحليل عميق للعلاقات الأسرية.</p>
+                    <div class="book-meta">
+                        <span>2019</span>
+                        <span>342 صفحة</span>
+                    </div>
+                    <button class="btn btn-primary download-book-btn" style="width: 100%; margin-top: 15px;" data-book="الدرر الثمينة في زواج السمينة">تحميل الكتاب</button>
+                </div>
+                
+                <div class="glass-card book-card">
+                    <div class="book-cover">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>الجائز وغير الجائز في زواج العجائز</h3>
+                    <div class="book-author">د. عثمان الخسيس</div>
+                    <p>دراسة قانونية واجتماعية شاملة للزواج في سن متأخرة، مع تحليل للأبعاد النفسية والاقتصادية.</p>
+                    <div class="book-meta">
+                        <span>2021</span>
+                        <span>278 صفحة</span>
+                    </div>
+                    <button class="btn btn-primary download-book-btn" style="width: 100%; margin-top: 15px;" data-book="الجائز وغير الجائز في زواج العجائز">تحميل الكتاب</button>
+                </div>
+                
+                <div class="glass-card book-card">
+                    <div class="book-cover">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>النقيط في فن لخريط</h3>
+                    <div class="book-author">د. مصطاف</div>
+                    <p>مرجع شامل للفنون التقليدية الموريتانية، مع شرح مفصل للتقنيات والأساليب المبتكرة.</p>
+                    <div class="book-meta">
+                        <span>2020</span>
+                        <span>195 صفحة</span>
+                    </div>
+                    <button class="btn btn-primary download-book-btn" style="width: 100%; margin-top: 15px;" data-book="النقيط في فن لخريط">تحميل الكتاب</button>
+                </div>
+                
+                <div class="glass-card book-card">
+                    <div class="book-cover">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>الكامل في المذاق</h3>
+                    <div class="book-author">د. مصطاف</div>
+                    <p>دليل شامل لفنون الطهي الموريتاني، من الأطباق التقليدية إلى المأكولات العالمية المعدلة.</p>
+                    <div class="book-meta">
+                        <span>2022</span>
+                        <span>412 صفحة</span>
+                    </div>
+                    <button class="btn btn-primary download-book-btn" style="width: 100%; margin-top: 15px;" data-book="الكامل في المذاق">تحميل الكتاب</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs">
+        <div class="container">
+            <div class="section-title">
+                <h2>البرامج المميزة</h2>
+                <p>احصل على شهادات معتمدة من كلية مكاطيع نعايل</p>
+            </div>
+            
+            <div class="programs-grid">
+                <div class="glass-card program-card">
+                    <div class="program-header">
+                        <h3>شهادة محترف في تعدال أتاي</h3>
+                        <div class="program-price">150,000 MRU</div>
+                    </div>
+                    <div class="program-duration">المدة: 6 أسابيع</div>
+                    <div class="program-instructor">المدرب: د. مبارك</div>
+                    <p>كن خبيراً معتمداً في طقوس تحضير الشاي التقليدي بمنهجية أكاديمية متقدمة.</p>
+                    <button class="btn btn-primary enroll-program-btn" style="width: 100%; margin-top: 15px;" data-program="شهادة محترف في تعدال أتاي" data-instructor="د. مبارك">سجل واحصل على الشهادة</button>
+                </div>
+                
+                <div class="glass-card program-card">
+                    <div class="program-header">
+                        <h3>دبلوم متقدم في لعب بلت وتورنيكه</h3>
+                        <div class="program-price">200,000 MRU</div>
+                    </div>
+                    <div class="program-duration">المدة: 8 أسابيع</div>
+                    <div class="program-instructor">المدرب: د. محمد لمين محمد يحي</div>
+                    <p>تحليل احترافي لألعاب الورق واستراتيجيات البلوت بمنهجية أكاديمية متقدمة.</p>
+                    <button class="btn btn-primary enroll-program-btn" style="width: 100%; margin-top: 15px;" data-program="دبلوم متقدم في لعب بلت وتورنيكه" data-instructor="د. محمد لمين محمد يحي">سجل واحصل على الشهادة</button>
+                </div>
+                
+                <div class="glass-card program-card">
+                    <div class="program-header">
+                        <h3>شهادة متقدمة في هندسة لخريط</h3>
+                        <div class="program-price">190,000 MRU</div>
+                    </div>
+                    <div class="program-duration">المدة: 10 أسابيع</div>
+                    <div class="program-instructor">المدرب: د. مصطاف</div>
+                    <p>إدارة المطابخ المنزلية والفنون الطهوية على مستوى الخبراء بمنهجية أكاديمية.</p>
+                    <button class="btn btn-primary enroll-program-btn" style="width: 100%; margin-top: 15px;" data-program="شهادة متقدمة في هندسة لخريط" data-instructor="د. مصطاف">سجل واحصل على الشهادة</button>
+                </div>
+                
+                <div class="glass-card program-card">
+                    <div class="program-header">
+                        <h3>شهادة التميز في فن لحليق</h3>
+                        <div class="program-price">60,000 MRU</div>
+                    </div>
+                    <div class="program-duration">المدة: 4 أسابيع</div>
+                    <div class="program-instructor">المدرب: د. مختار</div>
+                    <p>إتقان تقنيات تأجيل المهام وإبداع الأعذار بمنهجية أكاديمية متقدمة.</p>
+                    <button class="btn btn-primary enroll-program-btn" style="width: 100%; margin-top: 15px;" data-program="شهادة التميز في فن لحليق" data-instructor="د. مختار">سجل واحصل على الشهادة</button>
+                </div>
+                
+                <div class="glass-card program-card">
+                    <div class="program-header">
+                        <h3>دبلوم متقدم في تحليل الأنمي</h3>
+                        <div class="program-price">240,000 MRU</div>
+                    </div>
+                    <div class="program-duration">المدة: 12 أسبوع</div>
+                    <div class="program-instructor">المدرب: د. عثمان الخسيس</div>
+                    <p>تحليل نقدي لسرد القصص المتحركة والمانجا بمنظور أكاديمي متقدم.</p>
+                    <button class="btn btn-primary enroll-program-btn" style="width: 100%; margin-top: 15px;" data-program="دبلوم متقدم في تحليل الأنمي" data-instructor="د. عثمان الخسيس">سجل واحصل على الشهادة</button>
+                </div>
+                
+                <div class="glass-card program-card">
+                    <div class="program-header">
+                        <h3>شهادة محترف في دراسات المسلسلات الأمريكية</h3>
+                        <div class="program-price">150,000 MRU</div>
+                    </div>
+                    <div class="program-duration">المدة: 8 أسابيع</div>
+                    <div class="program-instructor">المدرب: د. إسماعيل صغير</div>
+                    <p>نقد المسلسلات التلفزيونية على مستوى الخبراء بمنهجية أكاديمية متقدمة.</p>
+                    <button class="btn btn-primary enroll-program-btn" style="width: 100%; margin-top: 15px;" data-program="شهادة محترف في دراسات المسلسلات الأمريكية" data-instructor="د. إسماعيل صغير">سجل واحصل على الشهادة</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>آراء طلابنا</h2>
+                <p>انطباعات طلابنا عن تجربتهم الأكاديمية</p>
+            </div>
+            
+            <div class="testimonials-container" id="testimonialsContainer">
+                <div class="glass-card testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="testimonial-author">
+                            <h4>وداد</h4>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"هذا أفضل موقع في موريتانيا! برافو شباب واستمروا. لا تنسوا إضافة شهادة زفيت حتى أسجل عندكم!"</p>
+                </div>
+                
+                <div class="glass-card testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="testimonial-author">
+                            <h4>الطشة</h4>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"وااااااصلووووو هذا رائع ما شاء الله! أحببت فكرة الكلية والمواد المبتكرة."</p>
+                </div>
+                
+                <div class="glass-card testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="testimonial-author">
+                            <h4>عبدو</h4>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"النصر لكم شباب واستمروا، هذا رائع جداً! أحببت فكرة الشهادات المضحكة."</p>
+                </div>
+            </div>
+            
+            <div class="glass-card testimonial-form">
+                <h3 style="text-align: center; margin-bottom: 20px;">أضف تعليقك</h3>
+                <div class="form-group">
+                    <label for="reviewerName">اسمك</label>
+                    <input type="text" id="reviewerName" placeholder="أدخل اسمك">
+                </div>
+                <div class="form-group">
+                    <label for="reviewComment">تعليقك</label>
+                    <textarea id="reviewComment" rows="4" placeholder="اكتب تعليقك هنا" style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 8px; font-family: inherit; font-size: 1rem;"></textarea>
+                </div>
+                <button class="btn btn-primary" id="submitReviewBtn" style="width: 100%;">إرسال التعليق</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>اتصل بنا</h2>
+                <p>تواصل مع كلية مكاطيع نعايل</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="glass-card contact-info">
+                    <h3 style="margin-bottom: 20px;">معلومات التواصل</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>الموقع</h4>
+                            <p>نواكشوط، موريتانيا</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>البريد الإلكتروني</h4>
+                            <p>info@makatie-naail.mr</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h4>المطور</h4>
+                            <p>محمد فال محمد سالم</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <div>
+                            <h4>وسائل التواصل الاجتماعي</h4>
+                            <div class="social-links" style="margin-top: 10px;">
+                                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="glass-card contact-info">
+                    <h3 style="margin-bottom: 20px;">نبذة عن المطور</h3>
+                    <p>تم تطوير هذا الموقع من قبل محمد فال محمد سالم (@lemrabe6) كمشروع ترفيهي. جميع المحتويات وهمية ولا تمتلك أي قيمة أكاديمية حقيقية.</p>
+                    
+                    <div style="margin-top: 30px;">
+                        <h4>التقنيات المستخدمة</h4>
+                        <ul style="margin-top: 10px; padding-right: 20px;">
+                            <li><i class="fas fa-check" style="color: var(--primary-blue); margin-left: 5px;"></i> HTML5</li>
+                            <li><i class="fas fa-check" style="color: var(--primary-blue); margin-left: 5px;"></i> CSS3</li>
+                            <li><i class="fas fa-check" style="color: var(--primary-blue); margin-left: 5px;"></i> JavaScript</li>
+                            <li><i class="fas fa-check" style="color: var(--primary-blue); margin-left: 5px;"></i> LocalStorage</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div>
+                    <div class="footer-logo">كلية <span>مكاطيع نعايل</span></div>
+                    <p class="footer-about">كلية أكاديمية تقدم برامج دراسية فريدة من نوعها. جميع الشهادات وهمية ولا تمتلك أي قيمة أكاديمية حقيقية.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="footer-heading">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#departments">البرامج الأكاديمية</a></li>
+                        <li><a href="#faculty">الهيئة التدريسية</a></li>
+                        <li><a href="#schedule">الجدول الدراسي</a></li>
+                        <li><a href="#dashboard">لوحة الطالب</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="footer-heading">خدماتنا</h3>
+                    <ul class="footer-links">
+                        <li><a href="#library">المكتبة الرقمية</a></li>
+                        <li><a href="#programs">البرامج المميزة</a></li>
+                        <li><a href="#testimonials">آراء الطلاب</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="footer-heading">تنويه مهم</h3>
+                    <p style="color: #aaa; font-size: 0.9rem; line-height: 1.6;">هذا الموقع للترفيه والمزاح فقط. جميع الشهادات وهمية وليس لها أي قيمة أكاديمية أو قانونية. لا تقدم هذه الشهادات لأي جهة رسمية. الموقع مصمم للضحك والمرح فقط.</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>تم التطوير بواسطة محمد فال محمد سالم | © 2025 كلية مكاطيع نعايل | جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Certificate Modal -->
+    <div id="certificateModal" class="modal">
+        <div class="modal-content certificate-content">
+            <span class="close">&times;</span>
+            <div id="certificateContent">
+                <!-- Certificate content will be generated here -->
+            </div>
+            <div class="certificate-actions-modal">
+                <button id="printCertificateBtn" class="btn btn-primary">طباعة الشهادة</button>
+                <button id="downloadCertificatePdfBtn" class="btn btn-secondary">تحميل كـ PDF</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Student ID Modal -->
+    <div id="idCardModal" class="modal">
+        <div class="modal-content id-card-content">
+            <span class="close">&times;</span>
+            <div id="idCardContent">
+                <!-- Student ID content will be generated here -->
+            </div>
+            <div class="id-card-actions">
+                <button id="printIdCardBtn" class="btn btn-primary">طباعة البطاقة</button>
+                <button id="downloadIdCardPdfBtn" class="btn btn-secondary">تحميل كـ PDF</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div id="loadingSpinner" class="loading-spinner">
+        <div class="spinner"></div>
+        <p>جاري التحميل...</p>
+    </div>
+
+    <!-- Watermark -->
+    <div class="watermark">lemrabe6</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
